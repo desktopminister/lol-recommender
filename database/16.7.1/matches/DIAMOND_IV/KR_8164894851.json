@@ -1,0 +1,89 @@
+{
+  "id": "KR_8164894851",
+  "tier": "DIAMOND_IV",
+  "patch": "16.7.760.9485",
+  "gameCreation": 1775566981822,
+  "gameDuration": 1480,
+  "participants": [
+    {
+      "championId": 517,
+      "win": true,
+      "lane": "TOP",
+      "kills": 3,
+      "deaths": 3,
+      "assists": 4
+    },
+    {
+      "championId": 76,
+      "win": true,
+      "lane": "JUNGLE",
+      "kills": 8,
+      "deaths": 2,
+      "assists": 8
+    },
+    {
+      "championId": 101,
+      "win": true,
+      "lane": "MIDDLE",
+      "kills": 8,
+      "deaths": 1,
+      "assists": 10
+    },
+    {
+      "championId": 110,
+      "win": true,
+      "lane": "BOTTOM",
+      "kills": 7,
+      "deaths": 2,
+      "assists": 6
+    },
+    {
+      "championId": 57,
+      "win": true,
+      "lane": "BOTTOM",
+      "kills": 1,
+      "deaths": 2,
+      "assists": 10
+    },
+    {
+      "championId": 75,
+      "win": false,
+      "lane": "TOP",
+      "kills": 2,
+      "deaths": 0,
+      "assists": 2
+    },
+    {
+      "championId": 5,
+      "win": false,
+      "lane": "JUNGLE",
+      "kills": 3,
+      "deaths": 9,
+      "assists": 2
+    },
+    {
+      "championId": 268,
+      "win": false,
+      "lane": "MIDDLE",
+      "kills": 2,
+      "deaths": 6,
+      "assists": 1
+    },
+    {
+      "championId": 202,
+      "win": false,
+      "lane": "BOTTOM",
+      "kills": 2,
+      "deaths": 4,
+      "assists": 2
+    },
+    {
+      "championId": 147,
+      "win": false,
+      "lane": "BOTTOM",
+      "kills": 1,
+      "deaths": 8,
+      "assists": 3
+    }
+  ]
+}

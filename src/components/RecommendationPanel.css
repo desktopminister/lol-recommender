@@ -1,0 +1,370 @@
+.recommendation-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100%;
+}
+
+.recommendation-panel.empty {
+  align-items: center;
+  justify-content: center;
+}
+
+.empty-state {
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.empty-icon {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.loading-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 40px;
+  color: var(--text-muted);
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid var(--border-color);
+  border-top-color: var(--accent-blue);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 12px;
+  border-bottom: none;
+}
+
+.panel-header h2 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.panel-subtitle {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mock-badge {
+  padding: 2px 8px;
+  background: rgba(200, 155, 60, 0.2);
+  border: 1px solid var(--accent-gold);
+  border-radius: 12px;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--accent-gold);
+}
+
+.tier-badge {
+  padding: 4px 10px;
+  background: var(--bg-tertiary);
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent-blue);
+  text-transform: uppercase;
+}
+
+.recommendations-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+}
+
+.empty-recommendations {
+  padding: 24px 16px;
+  border-radius: 10px;
+  background: var(--bg-tertiary);
+  color: var(--text-muted);
+}
+
+.recommendation-card {
+  background: var(--bg-tertiary);
+  border-radius: 10px;
+  padding: 14px;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+  animation: cardAppear 0.3s ease-out;
+  animation-fill-mode: backwards;
+}
+
+.recommendation-card:nth-child(1) { animation-delay: 0s; }
+.recommendation-card:nth-child(2) { animation-delay: 0.05s; }
+.recommendation-card:nth-child(3) { animation-delay: 0.1s; }
+.recommendation-card:nth-child(4) { animation-delay: 0.15s; }
+.recommendation-card:nth-child(5) { animation-delay: 0.2s; }
+
+@keyframes cardAppear {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.recommendation-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-gold);
+  box-shadow: 0 4px 12px rgba(200, 155, 60, 0.15);
+}
+
+.recommendation-card.rank-1 {
+  border-color: var(--accent-gold);
+  background: linear-gradient(135deg, var(--bg-tertiary) 0%, rgba(200, 155, 60, 0.15) 100%);
+  box-shadow: 0 2px 8px rgba(200, 155, 60, 0.2);
+}
+
+.recommendation-card.rank-1:hover {
+  box-shadow: 0 4px 16px rgba(200, 155, 60, 0.3);
+}
+
+.recommendation-card.rank-2 {
+  border-color: #c0c0c0;
+  background: linear-gradient(135deg, var(--bg-tertiary) 0%, rgba(192, 192, 192, 0.1) 100%);
+}
+
+.recommendation-card.rank-3 {
+  border-color: #cd7f32;
+  background: linear-gradient(135deg, var(--bg-tertiary) 0%, rgba(205, 127, 50, 0.1) 100%);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.rank-badge {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--bg-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.recommendation-card.rank-1 .rank-badge {
+  background: var(--accent-gold);
+  color: var(--bg-primary);
+}
+
+.champion-info {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.champion-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  background: var(--bg-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--accent-gold);
+  overflow: hidden;
+}
+
+.champion-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.champion-initial {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-card);
+  color: var(--accent-gold);
+}
+
+.champion-details {
+  flex: 1;
+}
+
+.recommendation-champion-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 4px 0;
+  position: static;
+  padding: 0;
+  background: transparent;
+  white-space: normal;
+}
+
+.champion-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.confidence-badge {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+}
+
+.confidence-icon {
+  font-size: 10px;
+}
+
+.confidence-text {
+  color: var(--text-muted);
+}
+
+.archetype-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.archetype-badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(10, 200, 185, 0.12);
+  color: var(--accent-blue);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.score-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6px 12px;
+  background: var(--bg-card);
+  border-radius: 8px;
+}
+
+.score-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--accent-gold);
+}
+
+.score-label {
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+.card-stats {
+  display: flex;
+  gap: 16px;
+  padding: 10px 0;
+  border-top: none;
+  border-bottom: none;
+  margin-bottom: 12px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stat-label {
+  font-size: 10px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.stat-value {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.win-rate {
+  color: var(--accent-green);
+}
+
+.pick-rate {
+  color: var(--accent-blue);
+}
+
+.games-count {
+  color: var(--text-secondary);
+}
+
+.card-reasons h4 {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin: 0 0 8px 0;
+  text-transform: uppercase;
+}
+
+.reasons-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.reason-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.reason-icon {
+  font-size: 14px;
+}
+
+.reason-text {
+  flex: 1;
+  color: var(--text-secondary);
+}
+
+.reason-value {
+  color: var(--accent-green);
+  font-weight: 600;
+  font-size: 11px;
+}

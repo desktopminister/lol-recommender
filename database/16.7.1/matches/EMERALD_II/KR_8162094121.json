@@ -1,0 +1,89 @@
+{
+  "id": "KR_8162094121",
+  "tier": "EMERALD_II",
+  "patch": "16.7.760.9485",
+  "gameCreation": 1775370498519,
+  "gameDuration": 988,
+  "participants": [
+    {
+      "championId": 5,
+      "win": false,
+      "lane": "NONE",
+      "kills": 1,
+      "deaths": 6,
+      "assists": 1
+    },
+    {
+      "championId": 64,
+      "win": false,
+      "lane": "NONE",
+      "kills": 6,
+      "deaths": 4,
+      "assists": 4
+    },
+    {
+      "championId": 134,
+      "win": false,
+      "lane": "NONE",
+      "kills": 1,
+      "deaths": 3,
+      "assists": 1
+    },
+    {
+      "championId": 22,
+      "win": false,
+      "lane": "NONE",
+      "kills": 5,
+      "deaths": 4,
+      "assists": 2
+    },
+    {
+      "championId": 147,
+      "win": false,
+      "lane": "NONE",
+      "kills": 0,
+      "deaths": 5,
+      "assists": 7
+    },
+    {
+      "championId": 897,
+      "win": true,
+      "lane": "NONE",
+      "kills": 8,
+      "deaths": 2,
+      "assists": 1
+    },
+    {
+      "championId": 76,
+      "win": true,
+      "lane": "NONE",
+      "kills": 4,
+      "deaths": 1,
+      "assists": 4
+    },
+    {
+      "championId": 99,
+      "win": true,
+      "lane": "NONE",
+      "kills": 3,
+      "deaths": 2,
+      "assists": 2
+    },
+    {
+      "championId": 110,
+      "win": true,
+      "lane": "NONE",
+      "kills": 1,
+      "deaths": 5,
+      "assists": 7
+    },
+    {
+      "championId": 800,
+      "win": true,
+      "lane": "NONE",
+      "kills": 6,
+      "deaths": 3,
+      "assists": 4
+    }
+  ]
+}

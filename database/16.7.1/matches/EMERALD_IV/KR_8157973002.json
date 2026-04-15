@@ -1,0 +1,89 @@
+{
+  "id": "KR_8157973002",
+  "tier": "EMERALD_IV",
+  "patch": "16.7.760.5228",
+  "gameCreation": 1775106480327,
+  "gameDuration": 1735,
+  "participants": [
+    {
+      "championId": 75,
+      "win": false,
+      "lane": "TOP",
+      "kills": 1,
+      "deaths": 7,
+      "assists": 5
+    },
+    {
+      "championId": 64,
+      "win": false,
+      "lane": "JUNGLE",
+      "kills": 13,
+      "deaths": 2,
+      "assists": 3
+    },
+    {
+      "championId": 910,
+      "win": false,
+      "lane": "MIDDLE",
+      "kills": 0,
+      "deaths": 7,
+      "assists": 5
+    },
+    {
+      "championId": 804,
+      "win": false,
+      "lane": "BOTTOM",
+      "kills": 6,
+      "deaths": 6,
+      "assists": 5
+    },
+    {
+      "championId": 555,
+      "win": false,
+      "lane": "BOTTOM",
+      "kills": 4,
+      "deaths": 5,
+      "assists": 10
+    },
+    {
+      "championId": 107,
+      "win": true,
+      "lane": "TOP",
+      "kills": 17,
+      "deaths": 5,
+      "assists": 4
+    },
+    {
+      "championId": 154,
+      "win": true,
+      "lane": "JUNGLE",
+      "kills": 2,
+      "deaths": 6,
+      "assists": 4
+    },
+    {
+      "championId": 101,
+      "win": true,
+      "lane": "MIDDLE",
+      "kills": 6,
+      "deaths": 3,
+      "assists": 3
+    },
+    {
+      "championId": 236,
+      "win": true,
+      "lane": "BOTTOM",
+      "kills": 1,
+      "deaths": 6,
+      "assists": 4
+    },
+    {
+      "championId": 267,
+      "win": true,
+      "lane": "BOTTOM",
+      "kills": 1,
+      "deaths": 4,
+      "assists": 7
+    }
+  ]
+}

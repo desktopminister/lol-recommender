@@ -1,0 +1,89 @@
+{
+  "id": "KR_8157011598",
+  "tier": "DIAMOND_I",
+  "patch": "16.7.758.4427",
+  "gameCreation": 1775028960246,
+  "gameDuration": 70,
+  "participants": [
+    {
+      "championId": 85,
+      "win": false,
+      "lane": "NONE",
+      "kills": 0,
+      "deaths": 0,
+      "assists": 0
+    },
+    {
+      "championId": 64,
+      "win": false,
+      "lane": "NONE",
+      "kills": 0,
+      "deaths": 0,
+      "assists": 0
+    },
+    {
+      "championId": 7,
+      "win": false,
+      "lane": "NONE",
+      "kills": 0,
+      "deaths": 0,
+      "assists": 0
+    },
+    {
+      "championId": 42,
+      "win": false,
+      "lane": "NONE",
+      "kills": 0,
+      "deaths": 0,
+      "assists": 0
+    },
+    {
+      "championId": 267,
+      "win": false,
+      "lane": "NONE",
+      "kills": 0,
+      "deaths": 0,
+      "assists": 0
+    },
+    {
+      "championId": 39,
+      "win": true,
+      "lane": "NONE",
+      "kills": 0,
+      "deaths": 0,
+      "assists": 0
+    },
+    {
+      "championId": 59,
+      "win": true,
+      "lane": "NONE",
+      "kills": 0,
+      "deaths": 0,
+      "assists": 0
+    },
+    {
+      "championId": 68,
+      "win": true,
+      "lane": "NONE",
+      "kills": 0,
+      "deaths": 0,
+      "assists": 0
+    },
+    {
+      "championId": 29,
+      "win": true,
+      "lane": "NONE",
+      "kills": 0,
+      "deaths": 0,
+      "assists": 0
+    },
+    {
+      "championId": 24,
+      "win": true,
+      "lane": "NONE",
+      "kills": 0,
+      "deaths": 0,
+      "assists": 0
+    }
+  ]
+}

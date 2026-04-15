@@ -1,0 +1,137 @@
+{
+  "id": "KR_8169629989",
+  "tier": "EMERALD_IV",
+  "patch": "16.7.760.9485",
+  "gameCreation": 1775914572181,
+  "gameDuration": 1401,
+  "participants": [
+    {
+      "championId": 2,
+      "win": false,
+      "lane": "MIDDLE",
+      "kills": 1,
+      "deaths": 6,
+      "assists": 2
+    },
+    {
+      "championId": 48,
+      "win": false,
+      "lane": "MIDDLE",
+      "kills": 2,
+      "deaths": 6,
+      "assists": 1
+    },
+    {
+      "championId": 69,
+      "win": true,
+      "lane": "BOTTOM",
+      "kills": 14,
+      "deaths": 9,
+      "assists": 3
+    },
+    {
+      "championId": 875,
+      "win": true,
+      "lane": "BOTTOM",
+      "kills": 6,
+      "deaths": 5,
+      "assists": 14
+    },
+    {
+      "championId": 54,
+      "win": true,
+      "lane": "BOTTOM",
+      "kills": 12,
+      "deaths": 6,
+      "assists": 5
+    },
+    {
+      "championId": 267,
+      "win": true,
+      "lane": "BOTTOM",
+      "kills": 5,
+      "deaths": 6,
+      "assists": 12
+    },
+    {
+      "championId": 67,
+      "win": false,
+      "lane": "MIDDLE",
+      "kills": 2,
+      "deaths": 7,
+      "assists": 7
+    },
+    {
+      "championId": 117,
+      "win": false,
+      "lane": "JUNGLE",
+      "kills": 0,
+      "deaths": 5,
+      "assists": 3
+    },
+    {
+      "championId": 268,
+      "win": false,
+      "lane": "BOTTOM",
+      "kills": 3,
+      "deaths": 4,
+      "assists": 0
+    },
+    {
+      "championId": 42,
+      "win": false,
+      "lane": "MIDDLE",
+      "kills": 8,
+      "deaths": 6,
+      "assists": 2
+    },
+    {
+      "championId": 267,
+      "win": false,
+      "lane": "MIDDLE",
+      "kills": 0,
+      "deaths": 8,
+      "assists": 4
+    },
+    {
+      "championId": 267,
+      "win": true,
+      "lane": "TOP",
+      "kills": 5,
+      "deaths": 4,
+      "assists": 22
+    },
+    {
+      "championId": 115,
+      "win": true,
+      "lane": "TOP",
+      "kills": 22,
+      "deaths": 4,
+      "assists": 5
+    },
+    {
+      "championId": 412,
+      "win": false,
+      "lane": "MIDDLE",
+      "kills": 4,
+      "deaths": 9,
+      "assists": 0
+    },
+    {
+      "championId": 86,
+      "win": true,
+      "lane": "TOP",
+      "kills": 12,
+      "deaths": 9,
+      "assists": 2
+    },
+    {
+      "championId": 82,
+      "win": true,
+      "lane": "TOP",
+      "kills": 4,
+      "deaths": 8,
+      "assists": 9
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "collectedAt": "2026-04-14T12:56:49.588Z",
+  "patch": "16.7.1",
+  "totalMatches": 3083,
+  "byTier": {
+    "DIAMOND_I": {
+      "matches": 337
+    },
+    "DIAMOND_II": {
+      "matches": 366
+    },
+    "DIAMOND_III": {
+      "matches": 555
+    },
+    "DIAMOND_IV": {
+      "matches": 478
+    },
+    "EMERALD_I": {
+      "matches": 193
+    },
+    "EMERALD_II": {
+      "matches": 325
+    },
+    "EMERALD_III": {
+      "matches": 440
+    },
+    "EMERALD_IV": {
+      "matches": 389
+    }
+  }
+}

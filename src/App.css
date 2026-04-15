@@ -1,0 +1,116 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-primary);
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  border-top: none;
+  box-shadow: none;
+}
+
+/* 연결 화면 */
+.connect-screen,
+.waiting-screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.connect-icon,
+.waiting-icon {
+  font-size: 64px;
+  margin-bottom: 24px;
+}
+
+.connect-screen h2,
+.waiting-screen h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+.connect-screen p,
+.waiting-screen p {
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+}
+
+.error-message {
+  color: var(--accent-red);
+  margin-bottom: 16px;
+}
+
+.reconnect-btn {
+  padding: 12px 32px;
+  background: var(--accent-blue);
+  color: var(--bg-primary);
+  font-weight: 600;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.reconnect-btn:hover {
+  background: #0dd4c4;
+}
+
+/* 드래프트 화면 */
+.draft-screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.top-controls {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 4px;
+}
+
+.draft-layout {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 20px;
+  min-height: 0;
+}
+
+.draft-board-container {
+  background: var(--bg-secondary);
+  border-radius: 12px;
+  padding: 20px;
+  overflow: auto;
+}
+
+.recommendation-container {
+  background: var(--bg-secondary);
+  border-radius: 12px;
+  padding: 20px;
+  overflow: auto;
+}
+
+/* 반응형 */
+@media (max-width: 1200px) {
+  .draft-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+  }
+  
+  .draft-board-container {
+    order: 1;
+  }
+  
+  .recommendation-container {
+    order: 2;
+  }
+}

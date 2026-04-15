@@ -1,0 +1,137 @@
+{
+  "id": "KR_8164573166",
+  "tier": "DIAMOND_III",
+  "patch": "16.7.760.9485",
+  "gameCreation": 1775550454059,
+  "gameDuration": 1212,
+  "participants": [
+    {
+      "championId": 64,
+      "win": true,
+      "lane": "TOP",
+      "kills": 6,
+      "deaths": 6,
+      "assists": 4
+    },
+    {
+      "championId": 45,
+      "win": true,
+      "lane": "JUNGLE",
+      "kills": 4,
+      "deaths": 6,
+      "assists": 6
+    },
+    {
+      "championId": 145,
+      "win": true,
+      "lane": "BOTTOM",
+      "kills": 8,
+      "deaths": 7,
+      "assists": 3
+    },
+    {
+      "championId": 164,
+      "win": true,
+      "lane": "MIDDLE",
+      "kills": 12,
+      "deaths": 2,
+      "assists": 9
+    },
+    {
+      "championId": 887,
+      "win": false,
+      "lane": "BOTTOM",
+      "kills": 1,
+      "deaths": 5,
+      "assists": 4
+    },
+    {
+      "championId": 86,
+      "win": false,
+      "lane": "BOTTOM",
+      "kills": 5,
+      "deaths": 5,
+      "assists": 0
+    },
+    {
+      "championId": 23,
+      "win": true,
+      "lane": "BOTTOM",
+      "kills": 11,
+      "deaths": 2,
+      "assists": 10
+    },
+    {
+      "championId": 267,
+      "win": false,
+      "lane": "BOTTOM",
+      "kills": 2,
+      "deaths": 4,
+      "assists": 5
+    },
+    {
+      "championId": 34,
+      "win": false,
+      "lane": "BOTTOM",
+      "kills": 3,
+      "deaths": 6,
+      "assists": 0
+    },
+    {
+      "championId": 127,
+      "win": false,
+      "lane": "BOTTOM",
+      "kills": 0,
+      "deaths": 6,
+      "assists": 2
+    },
+    {
+      "championId": 43,
+      "win": false,
+      "lane": "MIDDLE",
+      "kills": 0,
+      "deaths": 4,
+      "assists": 2
+    },
+    {
+      "championId": 61,
+      "win": true,
+      "lane": "TOP",
+      "kills": 12,
+      "deaths": 4,
+      "assists": 6
+    },
+    {
+      "championId": 122,
+      "win": true,
+      "lane": "BOTTOM",
+      "kills": 7,
+      "deaths": 7,
+      "assists": 9
+    },
+    {
+      "championId": 432,
+      "win": true,
+      "lane": "BOTTOM",
+      "kills": 3,
+      "deaths": 8,
+      "assists": 7
+    },
+    {
+      "championId": 62,
+      "win": false,
+      "lane": "MIDDLE",
+      "kills": 2,
+      "deaths": 4,
+      "assists": 0
+    },
+    {
+      "championId": 37,
+      "win": false,
+      "lane": "BOTTOM",
+      "kills": 5,
+      "deaths": 5,
+      "assists": 2
+    }
+  ]
+}
